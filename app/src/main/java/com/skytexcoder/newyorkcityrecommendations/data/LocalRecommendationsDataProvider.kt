@@ -78,7 +78,7 @@ object LocalRecommendationsDataProvider {
         ),
         Recommendation(
             12, Category.Parks, "Washington Square Park",
-            "A marshaling ground for cultural advancement and a meeting place for students and locals, centered around the iconic arch.",
+            "A marshalling ground for cultural advancement and a meeting place for students and locals, centered around the iconic arch.",
             "Greenwich Village, NY",
             "https://loremflickr.com/500/500/arch,park"
         ),
